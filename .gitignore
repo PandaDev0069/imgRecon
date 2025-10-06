@@ -1,1 +1,11 @@
-/labelImg
+# Ignore pycache files
+__pycache__/
+*.py[cod]
+*$py.class
+# Ignore virtual environment folders
+venv/
+env/
+.venv/
+
+# Ignore LabelImage folders
+labelImg/
