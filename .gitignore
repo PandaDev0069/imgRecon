@@ -9,3 +9,8 @@ env/
 
 # Ignore LabelImage folders
 labelImg/
+
+# Ignore videos
+A/
+B/
+C/
