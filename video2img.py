@@ -3,9 +3,9 @@ import os
 import os.path as osp
 
 # 入力動画ファイル
-video_path = r"C/C_DSCF0253.AVI"
+video_path = r"C/C_DSCF0040.AVI"
 # 出力フォルダ
-output_dir = r"data/frames"
+output_dir = r"data/C_set/data/"
 
 # 出力先フォルダが無ければ作成
 os.makedirs(output_dir, exist_ok=True)
